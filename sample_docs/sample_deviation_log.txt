@@ -1,0 +1,9 @@
+DEVIATION INCIDENT LOG - DEV-2026-089
+Date/Time Detected: 2026-12-06 02:15 AM
+Location: Cold Room Storage Chamber B1 (2-8 C Zone)
+Affected Material: Monoclonal Antibody Bulk Drug Substance (Batch #MAB-2026-114, 120 Liters)
+Incident Summary:
+During the night shift, the primary glycol chiller compressor tripped due to a clogged condenser filter. Cold Room B1 temperature rose above 8.0 C at 02:15 AM and peaked at 11.4 C for a total duration of 48 minutes before the on-duty technician noticed the local panel alarm and transferred Batch #MAB-2026-114 to Backup Cold Chamber B2 at 03:03 AM.
+Additional Findings:
+1. Automated SMS escalation to the Warehouse Supervisor failed because the secondary alert gateway was disabled during routine IT maintenance.
+2. The condenser filter preventive maintenance schedule had been overdue by 12 days.
